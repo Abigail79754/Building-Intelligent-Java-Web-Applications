@@ -24,7 +24,7 @@ Links
 
 * GitHub repository: https://github.com/Abigail79754/Building-Intelligent-Java-Web-Applications
 * YouTube recording: https://youtu.be/rA93vpC56qA
-* Editable PowerPoint: Building_Intelligent_Java_Web_Applications.pptx
+* Editable PowerPoint: https://github.com/Abigail79754/Building-Intelligent-Java-Web-Applications/blob/main/Building_Intelligent_Java_Web_Applications.pptx
 
 Learning objectives
 
